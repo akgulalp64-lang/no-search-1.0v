@@ -1,6 +1,0 @@
-dist/
-build/
-installer/
-__pycache__/
-*.spec
-*.pyc
